@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import CinematicVideoPlayer from "@/components/blackhole-effect/CinematicVideoPlayer";
+import BlackHoleCanvas from "@/components/blackhole-effect/BlackHoleCanvas";
 
 export default function BlackHoleEffectPage() {
     return (
@@ -19,8 +19,8 @@ export default function BlackHoleEffectPage() {
                     </p>
                 </header>
 
-                <main className="flex-1 flex items-center justify-center">
-                    <CinematicVideoPlayer />
+                <main className="flex-1 flex items-center justify-center w-full h-full">
+                    <BlackHoleCanvas />
                 </main>
             </div>
         </div>

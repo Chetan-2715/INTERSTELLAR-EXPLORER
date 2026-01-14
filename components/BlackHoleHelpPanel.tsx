@@ -164,7 +164,7 @@ export const BlackHoleHelpPanel: React.FC<BlackHoleHelpPanelProps> = ({ isOpen, 
                             {/* Notes */}
                             <div className="pt-4 border-t border-white/10">
                                 <p className="text-xs text-white/40 italic text-center">
-                                    The sidebar closes when clicking outside or pressing the "X" icon.
+                                    The sidebar closes when clicking outside or pressing the &quot;X&quot; icon.
                                 </p>
                             </div>
                         </div>

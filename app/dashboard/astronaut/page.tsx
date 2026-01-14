@@ -44,7 +44,7 @@ export default function AstronautChatPage() {
 
         try {
             const firstUserIndex = messages.findIndex(m => m.role === 'user');
-            let validHistory = firstUserIndex !== -1 ? messages.slice(firstUserIndex) : [];
+            const validHistory = firstUserIndex !== -1 ? messages.slice(firstUserIndex) : [];
             if (validHistory.length > 0 && validHistory[validHistory.length - 1].role === 'user') {
                 validHistory.pop();
             }

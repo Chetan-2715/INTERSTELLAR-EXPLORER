@@ -47,7 +47,7 @@ export const WeatherHelpPanel: React.FC<WeatherHelpPanelProps> = ({ isOpen, onCl
                                     <h3 className="text-lg font-orbitron font-bold">Geomagnetic Storm (Kp)</h3>
                                 </div>
                                 <div className="bg-white/5 rounded-lg p-4 space-y-2 text-sm text-blue-100 leading-relaxed border border-white/5">
-                                    <p><strong className="text-cyan-400">What it represents:</strong> The Kp index quantifies disturbances in the horizontal component of Earth's magnetic field. It serves as a global geomagnetic storm index.</p>
+                                    <p><strong className="text-cyan-400">What it represents:</strong> The Kp index quantifies disturbances in the horizontal component of Earth&apos;s magnetic field. It serves as a global geomagnetic storm index.</p>
                                     <p><strong className="text-cyan-400">Range (0-9):</strong> A scale from 0 (quiet) to 9 (extreme storm).</p>
                                     <ul className="list-disc list-inside space-y-1 ml-2 text-white/70">
                                         <li>0-2: Quiet</li>
@@ -71,8 +71,8 @@ export const WeatherHelpPanel: React.FC<WeatherHelpPanelProps> = ({ isOpen, onCl
                                     <div className="mt-2 pt-2 border-t border-white/10">
                                         <p><strong className="text-cyan-400">Bz (Vertical Component):</strong> The north-south direction of the IMF.</p>
                                         <ul className="list-disc list-inside space-y-1 ml-2 text-white/70 mt-1">
-                                            <li><span className="text-green-400">Positive (+):</span> Northward (Earth's shield blocks most particles).</li>
-                                            <li><span className="text-red-400">Negative (-):</span> Southward (Cancels Earth's field, allowing energy in &rarr; Auroras!).</li>
+                                            <li><span className="text-green-400">Positive (+):</span> Northward (Earth&apos;s shield blocks most particles).</li>
+                                            <li><span className="text-red-400">Negative (-):</span> Southward (Cancels Earth&apos;s field, allowing energy in &rarr; Auroras!).</li>
                                         </ul>
                                         <p className="text-xs text-white/50 mt-1">Unit: nanoTesla (nT)</p>
                                     </div>
@@ -94,7 +94,7 @@ export const WeatherHelpPanel: React.FC<WeatherHelpPanelProps> = ({ isOpen, onCl
                                         <div className="bg-orange-600/50 p-1 rounded">M</div>
                                         <div className="bg-red-600/50 p-1 rounded">X</div>
                                     </div>
-                                    <p><strong className="text-cyan-400">Class M:</strong> Medium-sized flares that can cause brief radio blackouts at Earth's poles.</p>
+                                    <p><strong className="text-cyan-400">Class M:</strong> Medium-sized flares that can cause brief radio blackouts at Earth&apos;s poles.</p>
                                     <p><strong className="text-cyan-400">Unit:</strong> Watts/m² (X-ray flux)</p>
                                     <p className="text-xs text-white/50">Example: 2.87e-6 W/m²</p>
                                 </div>
@@ -106,7 +106,7 @@ export const WeatherHelpPanel: React.FC<WeatherHelpPanelProps> = ({ isOpen, onCl
                                 <div className="grid gap-3 text-xs text-blue-200">
                                     <div className="flex items-center gap-2">
                                         <Zap className="w-4 h-4 text-blue-400" />
-                                        <span>Monitors Earth's geomagnetic stability.</span>
+                                        <span>Monitors Earth&apos;s geomagnetic stability.</span>
                                     </div>
                                     <div className="flex items-center gap-2">
                                         <Wind className="w-4 h-4 text-green-400" />

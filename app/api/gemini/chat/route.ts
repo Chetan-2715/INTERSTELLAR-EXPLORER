@@ -42,7 +42,7 @@ export async function POST(req: NextRequest) {
         const result = await chat.sendMessage(message);
         const response = await result.response;
 
-        let text = response.text();
+        const text = response.text();
         if (!text) throw new Error("Empty response");
 
         // Optional: We don't strictly need cleanText if we want Markdown, 

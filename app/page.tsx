@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/Button";
+import { RippleButton } from "@/components/ui/RippleButton";
 import { motion, AnimatePresence } from "framer-motion";
 import { useRouter } from "next/navigation";
 import dynamic from "next/dynamic";
@@ -55,6 +56,21 @@ export default function Home() {
   const [isLaunching, setIsLaunching] = useState(false);
   const router = useRouter();
 
+  useEffect(() => {
+    // Check if user has already seen the intro in this session
+    const hasSeen = typeof window !== 'undefined' && sessionStorage.getItem("hasSeenIntro");
+    if (hasSeen) {
+      setVideoFinished(true);
+    }
+  }, []);
+
+  const handleVideoFinish = () => {
+    setVideoFinished(true);
+    if (typeof window !== 'undefined') {
+      sessionStorage.setItem("hasSeenIntro", "true");
+    }
+  };
+
   const handleLaunch = (path: string) => {
     setIsLaunching(true);
     setTimeout(() => {
@@ -88,8 +104,18 @@ export default function Home() {
           muted
           playsInline
           className="w-full h-full object-cover"
-          onEnded={() => setVideoFinished(true)}
+          onEnded={handleVideoFinish}
         />
+
+        {/* Skip Button */}
+        {!videoFinished && (
+          <button
+            onClick={handleVideoFinish}
+            className="absolute top-8 right-8 z-[110] px-6 py-2 bg-black/40 hover:bg-white/10 text-white/70 hover:text-white border border-white/10 hover:border-white/30 backdrop-blur-md rounded-full transition-all duration-300 font-orbitron tracking-widest text-xs uppercase"
+          >
+            Skip Intro
+          </button>
+        )}
       </div>
 
       {/* Main Landing Page */}
@@ -150,19 +176,20 @@ export default function Home() {
             transition={{ delay: 0.9, type: "spring", stiffness: 100 }}
             className="flex flex-col md:flex-row gap-6 mt-8 w-full justify-center z-10"
           >
-            <Button
+            <RippleButton
+              rippleColor="#00f0ff"
               onClick={() => handleLaunch('/login')}
-              className="w-full md:w-auto text-lg px-12 py-6 shadow-[0_0_30px_rgba(0,240,255,0.3)] hover:shadow-[0_0_50px_rgba(0,240,255,0.6)] border border-cyan-400/30"
+              className="w-full md:w-auto text-lg px-12 py-6 shadow-[0_0_30px_rgba(0,240,255,0.3)] hover:shadow-[0_0_50px_rgba(0,240,255,0.6)] border border-cyan-400/30 bg-cyan-950/50 text-cyan-100 hover:bg-cyan-900/50 font-orbitron font-bold tracking-wider"
             >
               ENTER HYPERDRIVE 🚀
-            </Button>
-            <Button
-              variant="outline"
+            </RippleButton>
+            <RippleButton
+              rippleColor="#a855f7"
               onClick={() => handleLaunch('/register')}
-              className="w-full md:w-auto text-lg px-12 py-6 border-purple-500 text-purple-400 hover:bg-purple-500/10 hover:shadow-[0_0_30px_rgba(112,0,255,0.3)]"
+              className="w-full md:w-auto text-lg px-12 py-6 border border-purple-500 text-purple-400 hover:bg-purple-500/10 hover:shadow-[0_0_30px_rgba(112,0,255,0.3)] bg-transparent font-orbitron font-bold tracking-wider"
             >
               JOIN MISSION 🚀
-            </Button>
+            </RippleButton>
           </motion.div>
         </div>
 

@@ -1,28 +1,23 @@
 "use client";
 
 import React from "react";
-import CinematicVideoPlayer from "@/components/blackhole-effect/CinematicVideoPlayer";
+import BlackHoleScene from "@/components/blackhole-effect/BlackHoleScene";
 
 export default function BlackHoleEffectPage() {
     return (
-        <div className="min-h-screen w-full relative overflow-hidden bg-black">
-            {/* Background Ambience */}
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-purple-900/20 via-black to-black z-0" />
+        <div className="h-[calc(100vh-80px)] w-full relative overflow-hidden bg-black flex flex-col">
+            <header className="absolute top-0 left-0 right-0 z-10 p-8 pointer-events-none">
+                <h1 className="text-4xl font-orbitron font-bold text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-purple-400 mb-2 drop-shadow-[0_0_10px_rgba(251,146,60,0.5)]">
+                    GARGANTUA SIMULATION
+                </h1>
+                <p className="text-orange-200/60 font-mono text-sm tracking-widest">
+                    GENERAL RELATIVITY // VISUALIZATION
+                </p>
+            </header>
 
-            <div className="relative z-10 w-full h-screen flex flex-col">
-                <header className="p-8">
-                    <h1 className="text-4xl font-orbitron font-bold text-white mb-2 text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-cyan-400">
-                        BLACK HOLE EFFECT
-                    </h1>
-                    <p className="text-blue-200/60 font-mono text-sm">
-                        VISUALIZATION MODULE // CINEMATIC RENDER
-                    </p>
-                </header>
-
-                <main className="flex-1 flex items-center justify-center">
-                    <CinematicVideoPlayer />
-                </main>
-            </div>
+            <main className="flex-1 w-full h-full">
+                <BlackHoleScene />
+            </main>
         </div>
     );
 }

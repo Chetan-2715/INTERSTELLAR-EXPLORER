@@ -26,6 +26,7 @@ const config: Config = {
             animation: {
                 "spin-slow": "spin 3s linear infinite",
                 "pulse-glow": "pulse-glow 3s infinite",
+                ripple: "ripple var(--duration, 600ms) linear",
             },
             keyframes: {
                 "pulse-glow": {
@@ -35,6 +36,10 @@ const config: Config = {
                     "50%": {
                         boxShadow: "0 0 20px #00f0ff, 0 0 30px #00f0ff",
                     },
+                },
+                ripple: {
+                    "0%": { transform: "scale(0)", opacity: "1" },
+                    "100%": { transform: "scale(4)", opacity: "0" },
                 },
             },
         },

@@ -12,20 +12,12 @@
 - **Hyperspeed Navigation**: Seamless transitions between pages with a custom hyperspeed warp effect.
 
 ### 🛰️ Interactive Modules
-1. **Satellite Tracker**:
-   - Real-time visualization of satellite positions using `satellite.js`.
-   - 3D globe integration with orbit paths.
-   - Live telemetry data for major satellites (ISS, Hubble, etc.).
 
-2. **Black Hole Simulation**:
-   - A scientifically-inspired visual simulation of a black hole's event horizon and accretion disk.
-   - Interactive controls to explore gravitational lensing effects.
-
-3. **Space Weather Station**:
+1. **Space Weather Station**:
    - Live data feed from NOAA/NASA APIs monitoring solar flares, geomagnetic storms, and solar wind conditions.
    - Critical alerts for space weather events affecting Earth.
 
-4. **Vision Analysis**:
+2. **Vision Analysis**:
    - Upload images of celestial bodies or spacecraft components.
    - The AI identifies objects, detects anomalies, and provides detailed scientific breakdowns.
 
@@ -91,14 +83,14 @@ Open [http://localhost:3000](http://localhost:3000) in your browser to begin the
 ├── app/                  # Next.js App Router pages and layouts
 │   ├── dashboard/        # Protected mission control routes
 │   │   ├── astronaut/    # AI Chat interface
-│   │   ├── blackhole-effect/ # Simulation component
+
 │   │   └── ...
 │   ├── api/              # Server-side API routes (safe key usage)
 │   └── page.tsx          # Landing page with 3D intro
 ├── components/           # Reusable UI and 3D components
 │   ├── ui/               # Buttons, Cards, Inputs (Shadcn/Custom)
 │   ├── canvas/           # Three.js canvas setups
-│   └── satellite/        # Satellite tracking logic
+
 ├── lib/                  # Utilities, hooks, and AI service configurations
 ├── public/               # Static assets (images, models)
 └── styles/               # Global styles and Tailwind configurations

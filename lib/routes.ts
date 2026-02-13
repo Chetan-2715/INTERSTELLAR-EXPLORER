@@ -1,4 +1,4 @@
-import { Scan, Activity, Bot, BrainCircuit, Play, Globe } from "lucide-react";
+import { Scan, Activity, Bot, BrainCircuit } from "lucide-react";
 
 export const APP_ROUTES = [
     {
@@ -25,16 +25,5 @@ export const APP_ROUTES = [
         icon: BrainCircuit,
         description: "Test your cosmic knowledge with dynamic AI-generated quizzes from easy level to real astronaut mode."
     },
-    {
-        title: "Black Hole Effect",
-        path: "/dashboard/blackhole-effect",
-        icon: Play,
-        description: "Experience a cinematic visualization of a black hole with gravitational lensing and accretion disk effects."
-    },
-    {
-        title: "Satellite Map",
-        path: "/dashboard/satellite",
-        icon: Globe,
-        description: "View live orbital positions of satellites using TLE-based real-time space tracking."
-    }
+
 ];
